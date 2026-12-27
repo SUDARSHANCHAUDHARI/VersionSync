@@ -68,7 +68,7 @@ def write_atomic(fp: Path, text: str):
 def main():
     if sys.argv[1:2] == ["--about"]:
         print("\n  VersionSync v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-              "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+              "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
         return
     ap = argparse.ArgumentParser(description="VersionSync — show/bump Android versions")
     ap.add_argument("root", nargs="?", default=".")
